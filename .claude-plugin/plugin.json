@@ -1,7 +1,7 @@
 {
   "name": "gooseworks-signals",
-  "version": "3.6.3",
-  "description": "Keep brand knowledge, read connected business data, research competitors and social posts, and manage files with GooseWorks in your AI app. When you ask, Goose also makes changes: it adds brands and saves facts, competitors and inspiration; saves, renames, moves and deletes files; shares files by public link; changes Klaviyo flows, templates and draft campaigns, where a flow set live sends its emails; and makes and changes Pinterest campaigns, where one turned on or given a bigger budget spends money.",
+  "version": "3.6.4",
+  "description": "Keep brand knowledge, read connected business data, research competitors and social posts, and manage files with GooseWorks. When you ask, Goose also makes changes: it saves brand facts, competitors and inspiration; saves, renames, moves and deletes files; shares files by public link; changes Klaviyo flows, templates and draft campaigns, where a live flow sends emails; and makes and changes Pinterest campaigns, which spend money once turned on.",
   "author": {
     "name": "GooseWorks",
     "email": "goose@gooseworks.ai",

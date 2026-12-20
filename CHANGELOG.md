@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.6.4
+
+- The plugin's summary is shorter, so Claude shows all of it.
+
 ## 3.6.3
 
 - These notes now say what changed for you, in plain words.
