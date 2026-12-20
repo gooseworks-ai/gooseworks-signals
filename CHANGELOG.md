@@ -1,8 +1,8 @@
 # Changelog
 
-## 3.6.1
+## 3.6.2
 
-- The description and README name every change Goose can make, like setting a Klaviyo flow live, which sends its emails, or turning a Pinterest campaign on, which spends its budget.
+- Goose says up front every change it can make for you: a Klaviyo flow it sets live sends its emails, a Pinterest campaign it turns on spends its budget, and it can delete files and share them by public link.
 
 ## 3.6.0
 
