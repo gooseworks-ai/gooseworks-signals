@@ -1,12 +1,18 @@
 # Changelog
 
+## 3.6.0
+
+- Research starts as soon as you ask. Competitor research and social post searches no longer show a price or wait for a yes.
+- social_search starts the search itself, so social_search_go is gone. job_get takes the jobId alone.
+- competitors_research can start a deep read, with the most pages Goose may read.
+
 ## 3.5.3
 
 - The Claude plugin has its own icon and lists its privacy policy.
 
 ## 3.5.2
 
-- The ChatGPT review package carries the demo recording.
+- ChatGPT's reviewers get a recording of Goose at work.
 
 ## 3.5.1
 
@@ -58,4 +64,4 @@
 
 ## 3.0.0
 
-This V3 package keeps brand setup and knowledge, connected business data, competitor and social research, supplied footage search, general files, and paid-research approval and progress. Plugin packaging and browser sign-in remain available for supported AI apps.
+This V3 release keeps brand setup and knowledge, connected business data, competitor and social research, supplied footage search, general files, and paid-research approval and progress. It still works in supported AI apps, with sign-in in the browser.

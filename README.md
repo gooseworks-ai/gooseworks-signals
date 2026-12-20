@@ -17,11 +17,11 @@ GooseWorks keeps your brand knowledge, reads connected business data, researches
 
 Goose reads your website and the sources you supply. Goose saves what it learns on My brand, where you can edit it. Connect business accounts on Integrations to read their data. You make ad and budget changes in Ads Manager.
 
-Paid research shows its price in credits first. Approve it on its card or at its link in Goose. A yes in chat cannot spend credits. The job card follows the research and lets you stop it.
+Research starts when you ask for it. A card follows the research and lets you stop it.
 
 ## What's inside
 
-The skills cover brand setup, brand files, brand pages, findings, competitor research, social inspiration, email gaps, supplied footage search, and ad and website results. The connector files keep the GooseWorks address and browser sign-in for Claude, ChatGPT, Codex and Cursor.
+The skills cover brand setup, brand files, brand pages, findings, competitor research, social inspiration, email gaps, supplied footage search, and ad and website results. It works in Claude, ChatGPT, Codex and Cursor, and you sign in to GooseWorks in your browser.
 
 ## Help
 
