@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.6.1
+
+- The description and README name every change Goose can make, like setting a Klaviyo flow live, which sends its emails, or turning a Pinterest campaign on, which spends its budget.
+
 ## 3.6.0
 
 - Research starts as soon as you ask. Competitor research and social post searches no longer show a price or wait for a yes.
